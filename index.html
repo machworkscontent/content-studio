@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Content Studio: a private review tool for my own short-form videos</title>
+<meta name="description" content="Content Studio is a private desktop tool I use to review my own short-form videos and send finished ones to my TikTok drafts." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./">Content <span>Studio</span></a>
+    <nav><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+
+  <p class="kicker">Private desktop tool · single creator</p>
+  <h1>Review my own videos, then send the approved cut to my TikTok drafts.</h1>
+  <p>Content Studio is a small tool that runs only on my own computer. I use it to review the short engineering and
+     history videos I make for my channel Machworks. When a video is approved, the tool uploads it to my own
+     TikTok account's inbox as a draft. I then finish the caption and music and publish it myself in the TikTok app.</p>
+  <p>The tool is not offered to the public and has no user accounts. The only TikTok account it connects to is the
+     channel owner's own.</p>
+
+  <h2>How it uses TikTok</h2>
+  <ol class="steps">
+    <li><b>Log in with TikTok</b> (Login Kit, scope <code>user.info.basic</code>). The channel owner signs in once, and the tool shows which account is connected.</li>
+    <li><b>Approve a video</b> inside the tool after frame-by-frame review.</li>
+    <li><b>Send to TikTok drafts</b> (Content Posting API, Upload, scope <code>video.upload</code>). The video goes to the creator's TikTok inbox.</li>
+    <li><b>Finish and post in TikTok.</b> The creator opens the inbox notification, edits and posts. The tool never publishes anything by itself.</li>
+  </ol>
+
+  <h2>Data</h2>
+  <p>Videos and sign-in tokens are kept only on the owner's computer. Nothing is collected from other people. See the
+     <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+
+  <footer>Content Studio · operated by the owner of the Machworks channel · Contact: <a href="mailto:machworkscontent@gmail.com">machworkscontent@gmail.com</a></footer>
+</main>
+</body>
+</html>

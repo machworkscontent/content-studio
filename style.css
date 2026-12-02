@@ -1,0 +1,18 @@
+:root { --bg: #0a0a0b; --ink: #ececec; --dim: #9a9aa2; --amber: #e8b13a; --line: #232327; }
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); font: 16px/1.65 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; }
+body { margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 36px; }
+.brand { font-weight: 800; font-size: 19px; letter-spacing: -.01em; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--amber); }
+nav a { color: var(--dim); text-decoration: none; margin-left: 18px; font-size: 14px; }
+nav a:hover, a { color: var(--amber); }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 14px; }
+h2 { font-size: 19px; margin: 34px 0 8px; }
+p, li { color: #d2d2d8; }
+.kicker { font: 600 12px ui-monospace, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; padding: 12px 0 12px 44px; position: relative; border-bottom: 1px solid var(--line); }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 12px; width: 28px; height: 28px; border: 1px solid var(--amber); color: var(--amber); border-radius: 50%; text-align: center; line-height: 26px; font-size: 13px; }
+footer { margin-top: 56px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
